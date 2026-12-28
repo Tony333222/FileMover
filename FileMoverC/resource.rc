@@ -1,4 +1,7 @@
-#define IDI_ICON1 101
+﻿#pragma code_page(65001)
+
+#include <windows.h>
+#include <commctrl.h>
 
 #include "resource.h"
 

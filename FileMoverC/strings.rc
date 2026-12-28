@@ -42,4 +42,6 @@ BEGIN
     IDS_SOURCE_SELECTED, "Source folder selected: %s"
     IDS_TARGET_SELECTED, "Target folder selected: %s"
     IDS_CANCELLING, "Cancelling..."
+    IDS_ABOUT_TITLE, "About FileMover"
+    IDS_ABOUT_OK, "OK"
 END
