@@ -1,0 +1,7 @@
+#define IDI_ICON1 101
+
+#include "resource.h"
+
+IDI_ICON1 ICON "icon.ico"
+
+#include "strings.rc"

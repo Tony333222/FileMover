@@ -1,0 +1,10 @@
+# 编译中间产物
+*.obj
+*.res
+*.log
+
+# IDE / 系统临时文件
+.vs/
+*.ilk
+Thumbs.db
+desktop.ini
